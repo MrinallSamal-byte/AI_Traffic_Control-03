@@ -13,3 +13,4 @@
 - 2026-02-03: Re-read the README to refresh context; the setup flow still makes sense.
 - 2026-02-11: Took stock of what is done and what is still open in this repo.
 - 2026-06-29: Checked for leftover placeholders in the notes and flagged two for later.
+- 2025-12-30: Reviewed the file names and confirmed they still describe their contents well.
