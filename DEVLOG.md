@@ -1,3 +1,4 @@
 # Dev Log
 
 - 2025-12-29: Spent a few minutes outlining a clearer quick-start example.
+- 2025-12-30: Scanned the README for stale links and flagged anything worth revisiting.
