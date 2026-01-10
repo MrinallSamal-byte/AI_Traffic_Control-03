@@ -2,3 +2,4 @@
 
 - 2025-12-29: Spent a few minutes outlining a clearer quick-start example.
 - 2025-12-30: Scanned the README for stale links and flagged anything worth revisiting.
+- 2026-01-10: Brief check-in: re-ran the usual commands and jotted down the result.
