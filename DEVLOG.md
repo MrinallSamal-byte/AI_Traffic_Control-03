@@ -5,3 +5,4 @@
 - 2026-01-10: Brief check-in: re-ran the usual commands and jotted down the result.
 - 2026-01-12: Light docs review: the wording in the intro could be tightened a little.
 - 2026-01-14: Brief planning session for the next small batch of edits.
+- 2026-01-16: Checked the notes against the current state of the repo.
