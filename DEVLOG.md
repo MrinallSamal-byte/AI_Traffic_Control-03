@@ -14,3 +14,4 @@
 - 2026-02-11: Took stock of what is done and what is still open in this repo.
 - 2026-06-29: Checked for leftover placeholders in the notes and flagged two for later.
 - 2025-12-30: Reviewed the file names and confirmed they still describe their contents well.
+- 2026-01-17: Checked that the instructions still line up with the current files.
