@@ -7,3 +7,4 @@
 - 2026-01-14: Brief planning session for the next small batch of edits.
 - 2026-01-16: Checked the notes against the current state of the repo.
 - 2026-01-17: Reviewed the recent layout tweaks and noted one spacing detail to revisit.
+- 2026-01-24: Checked the build steps locally; everything behaved as expected.
