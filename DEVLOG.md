@@ -9,3 +9,4 @@
 - 2026-01-17: Reviewed the recent layout tweaks and noted one spacing detail to revisit.
 - 2026-01-24: Checked the build steps locally; everything behaved as expected.
 - 2026-01-27: Followed up on a small question from earlier and noted the answer.
+- 2026-01-31: Summarised what is in this repo for my own future reference.
