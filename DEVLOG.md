@@ -10,3 +10,4 @@
 - 2026-01-24: Checked the build steps locally; everything behaved as expected.
 - 2026-01-27: Followed up on a small question from earlier and noted the answer.
 - 2026-01-31: Summarised what is in this repo for my own future reference.
+- 2026-02-03: Re-read the README to refresh context; the setup flow still makes sense.
