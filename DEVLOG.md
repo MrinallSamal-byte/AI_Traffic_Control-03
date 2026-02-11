@@ -11,3 +11,4 @@
 - 2026-01-27: Followed up on a small question from earlier and noted the answer.
 - 2026-01-31: Summarised what is in this repo for my own future reference.
 - 2026-02-03: Re-read the README to refresh context; the setup flow still makes sense.
+- 2026-02-11: Took stock of what is done and what is still open in this repo.
