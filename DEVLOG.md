@@ -16,3 +16,4 @@
 - 2025-12-30: Reviewed the file names and confirmed they still describe their contents well.
 - 2026-01-17: Checked that the instructions still line up with the current files.
 - 2026-02-04: Reviewed the project's open questions and closed a couple of them mentally.
+- 2026-02-18: Short session today: reviewed pending tweaks and kept the scope small.
