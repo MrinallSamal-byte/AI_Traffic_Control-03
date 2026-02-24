@@ -17,3 +17,4 @@
 - 2026-01-17: Checked that the instructions still line up with the current files.
 - 2026-02-04: Reviewed the project's open questions and closed a couple of them mentally.
 - 2026-02-18: Short session today: reviewed pending tweaks and kept the scope small.
+- 2026-02-24: Spent a few minutes thinking about how to make the docs easier to skim.
