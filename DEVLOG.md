@@ -19,3 +19,4 @@
 - 2026-02-18: Short session today: reviewed pending tweaks and kept the scope small.
 - 2026-02-24: Spent a few minutes thinking about how to make the docs easier to skim.
 - 2026-03-21: Brief session: organised notes and noted what to pick up next.
+- 2026-06-03: Tidied up my notes for this repo and parked a few ideas for later.
