@@ -32,3 +32,7 @@ means a new contributor can work through it without asking for tribal knowledge.
 - If any step above no longer matches the code, open a small docs PR to correct it.
 - If a check fails repeatedly, convert it into an automated test or CI check.
 - Link this note from any runbook or issue that touches this area.
+
+## Companion checklist
+
+See the [companion checklist](020-ml-inference-unit-tests-operations-handbook-checklist.md) for the tick-box version of "What to check".
