@@ -21,3 +21,4 @@
 - 2026-03-21: Brief session: organised notes and noted what to pick up next.
 - 2026-06-03: Tidied up my notes for this repo and parked a few ideas for later.
 - 2026-06-23: Spent a little time reviewing recent changes and checking nothing obvious was missed.
+- 2026-12-31: tidied the backlog and archived items that are done.
